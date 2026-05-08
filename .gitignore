@@ -1,0 +1,17 @@
+﻿# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Resources
+resources/*.pptx
+resources/*.docx
+resources/*.pdf
+
+# Outputs (keep drafts tracked if you want; otherwise ignore)
+# drafts/
